@@ -1,0 +1,5 @@
+{
+  "name": "Bed Saathi",
+  "description": "A real-time hospital bed availability tracker for Navi Mumbai. It allows public users to view hospital data and submit reviews, while hospital admins can manage bed availability and patient feedback.",
+  "requestFramePermissions": []
+}
