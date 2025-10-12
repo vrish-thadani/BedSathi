@@ -269,21 +269,6 @@ bed-saathi/
 
 ---
 
-## 📸 SCREENSHOTS
-
-### Public Dashboard
-![Public Dashboard](screenshots/public-dashboard.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
-
-### Patient Queue
-![Patient Queue](screenshots/patient-queue.png)
-
-### Hospital Details
-![Hospital Details](screenshots/hospital-details.png)
-
----
 
 ## 📚 DOCUMENTATION
 
