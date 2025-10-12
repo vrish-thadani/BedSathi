@@ -8,17 +8,16 @@ A real-time hospital bed availability platform that connects patients with hospi
 
 ## 📋 TABLE OF CONTENTS
 
-- [About](#about)
-- [Features](#features)
-- [Technology Stack](#technology-stack)
-- [Login Credentials](#login-credentials)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Data Structures Implemented](#data-structures-implemented)
-- [Business Model](#business-model)
-- [Screenshots](#screenshots)
-- [Documentation](#documentation)
+- [About]
+- [Features]
+- [Technology Stack]
+- [Login Credentials]
+- [Installation]
+- [Usage]
+- [Project Structure]
+- [Data Structures Implemented]
+- [Business Model]
+- [Documentation]
 
 ---
 
